@@ -1,3 +1,3 @@
-<img src="bannerone" width="50%">
+<img src="bannerone" width="75%">
 <hr>
 <p align="center">
