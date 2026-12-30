@@ -2,6 +2,9 @@
 <hr>
 <p align="center">  
 </p>
+
+<img src="headerone" width="50%"><img src="headertwo" width="50%">
+
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F72322&width=435&lines=%E2%9D%9B+this+user+is+a+spider-vampire+%E2%9D%9C" alt="Typing SVG" /></a>
   
   </p>
