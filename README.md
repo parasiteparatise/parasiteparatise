@@ -6,12 +6,9 @@
 <p align="center">  
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F72322&width=435&lines=%E2%9D%9B+this+user+is+a+vampire+%E2%9D%9C" alt="Typing SVG" /></a>
 
-</p>
+<img src="ibite" width="20%" align="right">
 
-<img src="headerone" width="50%"><img src="headerone2" width="50%">
-
-<p align="left">
-  <img src="alice cullen" width="180" align="right">
+<img src="headerone" width="35%"><img src="headerone2" width="35%">
 
   <p align="left"><b>introduction</b> 
     
