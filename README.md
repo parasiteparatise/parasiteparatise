@@ -13,12 +13,12 @@
 <img src="headerone" width="50%"><img src="headerone2" width="50%">
 </p>
 
-<h2 align="center"><em>About me</em></h2>
-
 <p align="left">
-  <img src="ibite" width="180" align="right">
+  <img src="manapic" width="200" align="right">
 
-  introduction texttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttext
+  <b>about me</b> 
+  
+  i'm an atheist, so don't try to force your beliefs onto me. i have suspected audhd , bpd and osdd-1b . i personally do not believe in gender in myself , view me as such idrc . mainly use she hym he pronouns though :p 
   <p align="center">
 
 <p align="center">
