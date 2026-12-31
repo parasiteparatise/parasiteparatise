@@ -26,6 +26,8 @@
 check out my other stuff
 [pronouns page](https://en.pronouns.page/@untitledvampire) [atabook](https://untitledvampire.atabook.org/) carrd in progress
 
+sorry this looks buns and spacious :,) learning slowly how to make a github profile
+
 <p align="center">
  <img src="manaheader">
 </p>
