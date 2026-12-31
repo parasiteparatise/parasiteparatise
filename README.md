@@ -13,6 +13,14 @@
 <img src="headerone" width="50%"><img src="headerone2" width="50%">
 </p>
 
+<h2 align="center"><em>About me</em></h2>
+
+<p align="left">
+  <img src="ibite" width="180" align="right">
+
+  introduction texttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttexttext
+  <p align="center">
+
 <p align="center">
  <img src="manaheader">
 </p>
