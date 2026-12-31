@@ -13,13 +13,15 @@
 <img src="headerone" width="50%"><img src="headerone2" width="50%">
 </p>
 
-<p align="left">
-  <img src="manapic" width="200" align="right">
-
-  <b>about me</b> 
+<details>
+  <summary>about me</summary>
   
   i'm an atheist, so don't try to force your beliefs onto me. i have suspected audhd , bpd and osdd-1b . i personally do not believe in gender in myself , view me as such idrc . mainly use she hym he pronouns though :p 
-  <p align="center">
+  </details>
+<p align="center">
+
+<p align="left">
+  <img src="manapic" width="180" align="right">
 
 check out my other stuff
 [pronouns page](https://en.pronouns.page/@untitledvampire) [atabook](https://untitledvampire.atabook.org/) carrd in progress
