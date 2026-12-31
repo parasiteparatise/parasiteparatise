@@ -21,6 +21,13 @@
   i'm an atheist, so don't try to force your beliefs onto me. i have suspected audhd , bpd and osdd-1b . i personally do not believe in gender in myself , view me as such idrc . mainly use she hym he pronouns though :p 
   <p align="center">
 
+check out my other stuff
+[pronouns page](https://en.pronouns.page/@untitledvampire) [atabook](https://untitledvampire.atabook.org/) carrd in progress
+
 <p align="center">
  <img src="manaheader">
+</p>
+
+<p align="center">
+<img src="headerone" width="50%"><img src="headerone2" width="50%">
 </p>
