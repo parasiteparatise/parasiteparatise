@@ -24,7 +24,7 @@
   <img src="manapic" width="180" align="right">
 
 check out my other stuff
-[pronouns page](https://en.pronouns.page/@untitledvampire) [atabook](https://untitledvampire.atabook.org/) carrd in progress
+[pronouns page](https://en.pronouns.page/@untitledvampire) [atabook](https://untitledvampire.atabook.org/) [dni list](https://basic-dni.crd.co/) carrd in progress
 
 sorry this looks buns and spacious :,) learning slowly how to make a github profile
 
