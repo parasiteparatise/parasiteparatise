@@ -29,7 +29,7 @@ check out my other stuff
 sorry this looks buns and spacious :,) learning slowly how to make a github profile
 
 <p align="center">
-<img src="headerone" width="40%"><img src="headerone2" width="40%">
+<img src="headerone" width="30%"><img src="headerone2" width="30%">
 </p>
 
 <p align="center">
