@@ -10,7 +10,7 @@
   <img src="postereal" alt="Background">
 
 <p align="center">
-<img src="headerone" width="50%"><img src="headerone2" width="50%">
+<img src="headerone" width="40%"><img src="headerone2" width="40%">
 </p>
 
 <details>
