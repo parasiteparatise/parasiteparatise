@@ -35,3 +35,5 @@ sorry this looks buns and spacious :,) learning slowly how to make a github prof
 <p align="center">
  <img src="manaheader">
 </p>
+
+<img src="bannertwo" width="50%"><img src="bannertwo" width="50%">
